@@ -3,276 +3,16 @@
   "source": "awit-at-papuri",
   "mode": "upcoming-celebrations",
   "dates": [
-    "2026-11-22",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-12-06"
   ],
   "records": [
-    {
-      "date": "2026-11-22",
-      "celebration": "Our Lord Jesus Christ, King of the Universe",
-      "language": "fil",
-      "origin": "lectionary",
-      "retrieved_at": "2026-11-16T00:00:04.875Z",
-      "source_url": "https://www.awitatpapuri.com/2026/11/22/linggo-nobyembre-22-2026/",
-      "source_date": "2026-11-22",
-      "lectionary_key": "year-a/our_lord_jesus_christ_king_of_the_universe",
-      "selected_mass": "mass-1",
-      "sections": [
-        {
-          "type": "first",
-          "heading": "UNANG PAGBASA",
-          "reference": "Ezekiel 34, 11-12. 15-17",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Pagbasa mula sa aklat ni propeta Ezekiel"
-            },
-            {
-              "type": "paragraph",
-              "text": "Ito ang ipinasasabi ng Panginoong Diyos: “Ako mismo ang maghahanap at mag-aalaga sa aking mga tupa. Kung paanong hinahanap ng pastol ang tupa niyang nawawala, gayon ko hahanapin ang aking tupa. Kukunin ko sila saanman sila itinapon noong panahon ng kanilang kasamaan. Ako mismo ang magpapastol sa kanila at hahanap ng kanilang pahingahan. Hahanapin ko ang nawawala, ibabalik ang nalalayo, hihilutin ang napilay, palalakasin ang mahihina, at babantayan ang malulusog at malalakas. Ibibigay ko sa kanila ang kailangan nilang pagkain."
-            },
-            {
-              "type": "paragraph",
-              "text": "“Sa inyo, aking kawan, ito ang sinasabi ko na inyong Diyos na Panginoon: Ako ang magiging hukom ninyo. Pagbubukurin ko ang mabubuti’t masasama, ang mga tupa at ang mga kambing.”"
-            },
-            {
-              "type": "paragraph",
-              "text": "Ang Salita ng Diyos."
-            }
-          ],
-          "id": "first"
-        },
-        {
-          "type": "psalm",
-          "heading": "SALMONG TUGUNAN",
-          "reference": "Salmo 22, 1-2a. 2b-3. 5-6",
-          "blocks": [
-            {
-              "type": "response",
-              "text": "Pastol ko’y Panginoong D’yos,\nhindi ako magdarahop."
-            },
-            {
-              "type": "stanza",
-              "text": "Panginoo’y aking Pastol, hindi ako magkukulang.\nAko’y pinahihimlay sa mainam na pastulan."
-            },
-            {
-              "type": "response",
-              "text": "Pastol ko’y Panginoong D’yos,\nhindi ako magdarahop."
-            },
-            {
-              "type": "stanza",
-              "text": "At inaakay niya ako sa tahimik na batisan,\nbinibigyan niya ako niyong bagong kalakasan.\nAt sang-ayon sa pangako na kaniyang binitiwan\nsa matuwid na landasi’y doon ako inaakay."
-            },
-            {
-              "type": "response",
-              "text": "Pastol ko’y Panginoong D’yos,\nhindi ako magdarahop."
-            },
-            {
-              "type": "stanza",
-              "text": "Sa harapan ng lingkod mo, ikaw ay may handang dulang,\nito’y iyong ginagawang nakikita ng kaaway;\nnalulugod ka sa akin na ulo ko ay langisan\nat pati na ang kalis ko ay iyong pinaaapaw.\nTunay na ang pag-ibig mo at ang iyong kabutihan,\nsasaaki’t tataglayin habang ako’y nabubuhay;\ndoon ako sa templo lalagi at mananahan."
-            },
-            {
-              "type": "response",
-              "text": "Pastol ko’y Panginoong D’yos,\nhindi ako magdarahop."
-            }
-          ],
-          "id": "psalm"
-        },
-        {
-          "type": "second",
-          "heading": "IKALAWANG PAGBASA",
-          "reference": "1 Corinto 15, 20-26. 28",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Pagbasa mula sa unang sulat ni Apostol San Pablo sa mga taga-Corinto"
-            },
-            {
-              "type": "paragraph",
-              "text": "Mga kapatid, si Kristo’y muling binuhay bilang katibayan na muling bubuhayin ang mga patay. Kung paanong dumating ang kamatayan sa pamamagitan ng isang tao, gayon din naman, dumating din ang muling pagkabuhay sa pamamagitan ng isang tao. Sapagkat kung paanong mamamatay ang lahat dahil sa kanilang kaugnayan kay Adan, gayon din naman, mabubuhay ang lahat dahil sa kanilang kaugnayan kay Kristo, ngunit ang bawat isa’y sa kanya-kanyang takdang panahon: si Kristo ang pinakauna sa lahat; pagkatapos, ang mga kay Kristo sa panahon ng pagparito niya. At darating ang wakas, pagkatapos malupig ni Kristo ang lahat ng kaharian, pamahalaan at kapangyarihan; at ibibigay niya sa Diyos at Ama ang paghahari. Sapagkat si Kristo’y dapat maghari hanggang sa malupig niya at lubusang mapasuko ang kanyang mga kaaway. Ang kahuli-hulihang kaaway na kanyang pasusukuin ay ang kamatayan. At kapag ang lahat ay nasa ilalim na ng kapangyarihan ni Kristo, ang Anak naman ang paiilalim sa kapangyarihan ng Diyos na naglagay ng lahat ng bagay sa ilalim ng kapangyarihan niya. Sa gayon, lubusang maghahari ang Diyos sa kalahat-lahatan."
-            },
-            {
-              "type": "paragraph",
-              "text": "Ang Salita ng Diyos."
-            }
-          ],
-          "id": "second"
-        },
-        {
-          "type": "acclamation",
-          "heading": "ALELUYA",
-          "reference": "Marcos 11, 9. 10",
-          "blocks": [
-            {
-              "type": "stanza",
-              "text": "Aleluya! Aleluya!\nPagpalain dumarating\nsa ngalan ng Poon natin,\npaghahari’y kanyang angkin.\nAleluya! Aleluya!"
-            }
-          ],
-          "id": "acclamation"
-        },
-        {
-          "type": "gospel",
-          "heading": "MABUTING BALITA",
-          "reference": "Mateo 25, 31-46",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Ang Mabuting Balita ng Panginoon ayon kay San Mateo"
-            },
-            {
-              "type": "paragraph",
-              "text": "Noong panahong iyon, sinabi ni Hesus sa kanyang mga alagad: “Darating ang Anak ng Tao bilang Hari, kasama ang lahat ng anghel, at luluklok sa kanyang maringal na trono. Sa panahong iyon, matitipon sa harapan niya ang lahat ng tao. Sila’y pagbubukud-bukurin niya, tulad ng ginagawa ng pastol sa mga tupa at mga kambing. Ilalagay niya sa kanyang kanan ang mga tupa, at sa kaliwa ang mga kambing. At sasabihin ng Hari sa mga nasa kanan, ‘Halikayo, mga pinagpala ng aking Ama! Pumasok na kayo at manirahan sa kahariang inihanda para sa inyo mula pa nang likhain ang sanlibutan. Sapagkat ako’y nagutom at inyong pinakain, nauhaw at inyong pinainom. Ako’y isang dayuhan at inyong pinatuloy. Ako’y walang maisuot at inyong pinaramtan, nagkasakit at inyong dinalaw; ako’y nabilanggo at inyong pinuntahan.’ Sasagot ang mga matuwid, ‘Panginoon, kailan po namin kayo nakitang nagutom at aming pinakain, o nauhaw at aming pinainom? Kailan po kayo naging dayuhan at aming pinatuloy, o kaya’y walang maisuot at aming pinaramtan? At kailan po namin kayo nakitang may sakit o nasa bilangguan at aming dinalaw?’ Sasabihin ng Hari, ‘Sinasabi ko sa inyo: nang gawin ninyo ito sa pinakahamak sa mga kapatid kong ito, ito ay sa akin ninyo ginawa.’"
-            },
-            {
-              "type": "paragraph",
-              "text": "“At sasabihin naman niya sa mga nasa kaliwa, ‘Lumayo kayo sa akin, mga sinumpa! Kayo’y pasaapoy na di mamamatay, na inihanda para sa diyablo at sa kanyang mga kampon. Sapagkat ako’y nagutom at hindi ninyo pinakain, nauhaw at hindi ninyo pinainom. Ako’y naging isang dayuhan at hindi ninyo pinatuloy; ako’y nawalan ng maisuot at hindi ninyo pinaramtan. Ako’y may sakit at nasa bilangguan at hindi ninyo dinalaw.’ At sasagot din sila, ‘Panginoon, kailan po namin kayo nakitang nagutom, nauhaw, naging dayuhan, nawalan ng maisuot, may sakit o nasa bilangguan, at hindi namin kayo pinaglingkuran?’ At sasabihin sa kanila ng Hari, ‘Sinasabi ko sa inyo: nang pagkaitan ninyo ng tulong ang pinakahamak sa mga ito, ako ang inyong pinagkaitan.’ Itataboy ang mga ito sa kaparusahang walang hanggan, ngunit ang mga matuwid ay tatanggap ng buhay na walang hanggan.”"
-            },
-            {
-              "type": "paragraph",
-              "text": "Ang Mabuting Balita ng Panginoon."
-            }
-          ],
-          "id": "gospel"
-        }
-      ],
-      "masses": [
-        {
-          "id": "mass-1",
-          "label": "The Solemnity of Our Lord Jesus Christ, King of the Universe (White)",
-          "display_label": "The Solemnity of Our Lord Jesus Christ, King of the Universe",
-          "vigil": false,
-          "source_url": "https://www.awitatpapuri.com/2026/11/22/linggo-nobyembre-22-2026/",
-          "source_date": "2026-11-22",
-          "lectionary_key": "year-a/our_lord_jesus_christ_king_of_the_universe",
-          "sections": [
-            {
-              "type": "first",
-              "heading": "UNANG PAGBASA",
-              "reference": "Ezekiel 34, 11-12. 15-17",
-              "blocks": [
-                {
-                  "type": "paragraph",
-                  "text": "Pagbasa mula sa aklat ni propeta Ezekiel"
-                },
-                {
-                  "type": "paragraph",
-                  "text": "Ito ang ipinasasabi ng Panginoong Diyos: “Ako mismo ang maghahanap at mag-aalaga sa aking mga tupa. Kung paanong hinahanap ng pastol ang tupa niyang nawawala, gayon ko hahanapin ang aking tupa. Kukunin ko sila saanman sila itinapon noong panahon ng kanilang kasamaan. Ako mismo ang magpapastol sa kanila at hahanap ng kanilang pahingahan. Hahanapin ko ang nawawala, ibabalik ang nalalayo, hihilutin ang napilay, palalakasin ang mahihina, at babantayan ang malulusog at malalakas. Ibibigay ko sa kanila ang kailangan nilang pagkain."
-                },
-                {
-                  "type": "paragraph",
-                  "text": "“Sa inyo, aking kawan, ito ang sinasabi ko na inyong Diyos na Panginoon: Ako ang magiging hukom ninyo. Pagbubukurin ko ang mabubuti’t masasama, ang mga tupa at ang mga kambing.”"
-                },
-                {
-                  "type": "paragraph",
-                  "text": "Ang Salita ng Diyos."
-                }
-              ],
-              "id": "first"
-            },
-            {
-              "type": "psalm",
-              "heading": "SALMONG TUGUNAN",
-              "reference": "Salmo 22, 1-2a. 2b-3. 5-6",
-              "blocks": [
-                {
-                  "type": "response",
-                  "text": "Pastol ko’y Panginoong D’yos,\nhindi ako magdarahop."
-                },
-                {
-                  "type": "stanza",
-                  "text": "Panginoo’y aking Pastol, hindi ako magkukulang.\nAko’y pinahihimlay sa mainam na pastulan."
-                },
-                {
-                  "type": "response",
-                  "text": "Pastol ko’y Panginoong D’yos,\nhindi ako magdarahop."
-                },
-                {
-                  "type": "stanza",
-                  "text": "At inaakay niya ako sa tahimik na batisan,\nbinibigyan niya ako niyong bagong kalakasan.\nAt sang-ayon sa pangako na kaniyang binitiwan\nsa matuwid na landasi’y doon ako inaakay."
-                },
-                {
-                  "type": "response",
-                  "text": "Pastol ko’y Panginoong D’yos,\nhindi ako magdarahop."
-                },
-                {
-                  "type": "stanza",
-                  "text": "Sa harapan ng lingkod mo, ikaw ay may handang dulang,\nito’y iyong ginagawang nakikita ng kaaway;\nnalulugod ka sa akin na ulo ko ay langisan\nat pati na ang kalis ko ay iyong pinaaapaw.\nTunay na ang pag-ibig mo at ang iyong kabutihan,\nsasaaki’t tataglayin habang ako’y nabubuhay;\ndoon ako sa templo lalagi at mananahan."
-                },
-                {
-                  "type": "response",
-                  "text": "Pastol ko’y Panginoong D’yos,\nhindi ako magdarahop."
-                }
-              ],
-              "id": "psalm"
-            },
-            {
-              "type": "second",
-              "heading": "IKALAWANG PAGBASA",
-              "reference": "1 Corinto 15, 20-26. 28",
-              "blocks": [
-                {
-                  "type": "paragraph",
-                  "text": "Pagbasa mula sa unang sulat ni Apostol San Pablo sa mga taga-Corinto"
-                },
-                {
-                  "type": "paragraph",
-                  "text": "Mga kapatid, si Kristo’y muling binuhay bilang katibayan na muling bubuhayin ang mga patay. Kung paanong dumating ang kamatayan sa pamamagitan ng isang tao, gayon din naman, dumating din ang muling pagkabuhay sa pamamagitan ng isang tao. Sapagkat kung paanong mamamatay ang lahat dahil sa kanilang kaugnayan kay Adan, gayon din naman, mabubuhay ang lahat dahil sa kanilang kaugnayan kay Kristo, ngunit ang bawat isa’y sa kanya-kanyang takdang panahon: si Kristo ang pinakauna sa lahat; pagkatapos, ang mga kay Kristo sa panahon ng pagparito niya. At darating ang wakas, pagkatapos malupig ni Kristo ang lahat ng kaharian, pamahalaan at kapangyarihan; at ibibigay niya sa Diyos at Ama ang paghahari. Sapagkat si Kristo’y dapat maghari hanggang sa malupig niya at lubusang mapasuko ang kanyang mga kaaway. Ang kahuli-hulihang kaaway na kanyang pasusukuin ay ang kamatayan. At kapag ang lahat ay nasa ilalim na ng kapangyarihan ni Kristo, ang Anak naman ang paiilalim sa kapangyarihan ng Diyos na naglagay ng lahat ng bagay sa ilalim ng kapangyarihan niya. Sa gayon, lubusang maghahari ang Diyos sa kalahat-lahatan."
-                },
-                {
-                  "type": "paragraph",
-                  "text": "Ang Salita ng Diyos."
-                }
-              ],
-              "id": "second"
-            },
-            {
-              "type": "acclamation",
-              "heading": "ALELUYA",
-              "reference": "Marcos 11, 9. 10",
-              "blocks": [
-                {
-                  "type": "stanza",
-                  "text": "Aleluya! Aleluya!\nPagpalain dumarating\nsa ngalan ng Poon natin,\npaghahari’y kanyang angkin.\nAleluya! Aleluya!"
-                }
-              ],
-              "id": "acclamation"
-            },
-            {
-              "type": "gospel",
-              "heading": "MABUTING BALITA",
-              "reference": "Mateo 25, 31-46",
-              "blocks": [
-                {
-                  "type": "paragraph",
-                  "text": "Ang Mabuting Balita ng Panginoon ayon kay San Mateo"
-                },
-                {
-                  "type": "paragraph",
-                  "text": "Noong panahong iyon, sinabi ni Hesus sa kanyang mga alagad: “Darating ang Anak ng Tao bilang Hari, kasama ang lahat ng anghel, at luluklok sa kanyang maringal na trono. Sa panahong iyon, matitipon sa harapan niya ang lahat ng tao. Sila’y pagbubukud-bukurin niya, tulad ng ginagawa ng pastol sa mga tupa at mga kambing. Ilalagay niya sa kanyang kanan ang mga tupa, at sa kaliwa ang mga kambing. At sasabihin ng Hari sa mga nasa kanan, ‘Halikayo, mga pinagpala ng aking Ama! Pumasok na kayo at manirahan sa kahariang inihanda para sa inyo mula pa nang likhain ang sanlibutan. Sapagkat ako’y nagutom at inyong pinakain, nauhaw at inyong pinainom. Ako’y isang dayuhan at inyong pinatuloy. Ako’y walang maisuot at inyong pinaramtan, nagkasakit at inyong dinalaw; ako’y nabilanggo at inyong pinuntahan.’ Sasagot ang mga matuwid, ‘Panginoon, kailan po namin kayo nakitang nagutom at aming pinakain, o nauhaw at aming pinainom? Kailan po kayo naging dayuhan at aming pinatuloy, o kaya’y walang maisuot at aming pinaramtan? At kailan po namin kayo nakitang may sakit o nasa bilangguan at aming dinalaw?’ Sasabihin ng Hari, ‘Sinasabi ko sa inyo: nang gawin ninyo ito sa pinakahamak sa mga kapatid kong ito, ito ay sa akin ninyo ginawa.’"
-                },
-                {
-                  "type": "paragraph",
-                  "text": "“At sasabihin naman niya sa mga nasa kaliwa, ‘Lumayo kayo sa akin, mga sinumpa! Kayo’y pasaapoy na di mamamatay, na inihanda para sa diyablo at sa kanyang mga kampon. Sapagkat ako’y nagutom at hindi ninyo pinakain, nauhaw at hindi ninyo pinainom. Ako’y naging isang dayuhan at hindi ninyo pinatuloy; ako’y nawalan ng maisuot at hindi ninyo pinaramtan. Ako’y may sakit at nasa bilangguan at hindi ninyo dinalaw.’ At sasagot din sila, ‘Panginoon, kailan po namin kayo nakitang nagutom, nauhaw, naging dayuhan, nawalan ng maisuot, may sakit o nasa bilangguan, at hindi namin kayo pinaglingkuran?’ At sasabihin sa kanila ng Hari, ‘Sinasabi ko sa inyo: nang pagkaitan ninyo ng tulong ang pinakahamak sa mga ito, ako ang inyong pinagkaitan.’ Itataboy ang mga ito sa kaparusahang walang hanggan, ngunit ang mga matuwid ay tatanggap ng buhay na walang hanggan.”"
-                },
-                {
-                  "type": "paragraph",
-                  "text": "Ang Mabuting Balita ng Panginoon."
-                }
-              ],
-              "id": "gospel"
-            }
-          ],
-          "reading_date": "2026-11-22"
-        }
-      ],
-      "liturgical_id": "our_lord_jesus_christ_king_of_the_universe"
-    },
     {
       "date": "2026-11-29",
       "celebration": "First Sunday of Advent",
       "language": "fil",
       "origin": "lectionary",
-      "retrieved_at": "2026-11-16T00:00:04.875Z",
+      "retrieved_at": "2026-11-23T00:58:05.685Z",
       "source_url": "https://www.awitatpapuri.com/2026/11/29/linggo-nobyembre-29-2026/",
       "source_date": "2026-11-29",
       "lectionary_key": "year-b/advent_1_sunday",
@@ -526,8 +266,292 @@
         }
       ],
       "liturgical_id": "advent_1_sunday"
+    },
+    {
+      "date": "2026-12-06",
+      "celebration": "Second Sunday of Advent",
+      "language": "fil",
+      "origin": "lectionary",
+      "retrieved_at": "2026-11-23T00:58:05.685Z",
+      "source_url": "https://www.awitatpapuri.com/2026/12/06/linggo-disyembre-6-2026/",
+      "source_date": "2026-12-06",
+      "lectionary_key": "year-b/advent_2_sunday",
+      "selected_mass": "mass-1",
+      "sections": [
+        {
+          "type": "first",
+          "heading": "UNANG PAGBASA",
+          "reference": "Isaias 40, 1-5. 9-11",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pagbasa mula sa aklat ni propeta Isaias"
+            },
+            {
+              "type": "stanza",
+              "text": "“Aliwin ninyo ang aking bayan,” sabi ng Diyos.\n“Aliwin ninyo sila.”\nInyong ibalita sa bayang Jerusalem,\nna hinango ko na sila sa pagka-alipin;\npagkat nagbayad na sila nang ibayo\nsa pagkakasalang ginawa sa akin.\nMay tinig na sumisigaw:\n“Ipaghanda ang Panginoon ng daan sa ilang;\nisang patag at matuwid na lansangan para sa ating Diyos.\nTambakan ang mga lambak,\npatagin ang mga burol at bundok\nat pantayin ang mga baku-bakong daan.\nMahahayag ang kaningningan ng Panginoon\nat makikita ng lahat.\nSiya mismo ang nagsabi nito.”\nAt ikaw, O Jerusalem,\nmabuting balita ay iyong ihayag.\nIkaw, Sion,\numakyat ka sa tuktok ng bundok.\nIkaw ay sumigaw, huwag kang masisindak, sabihin sa Juda,\n“Narito ang iyong Diyos!”\nDumarating ang Panginoong Makapangyarihan\ntaglay ang gantimpala sa mga hinirang;\nat tulad ng pastol,\nyaong kawan niya ay kakalingain,\nsa sariling bisig.\nyaong mga tupa’y kanyang titipunin;\nsa kanyang kandungan ay pagyayamanin,\nat papatnubayan ang tupang may supling."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ang Salita ng Diyos."
+            }
+          ],
+          "id": "first"
+        },
+        {
+          "type": "psalm",
+          "heading": "SALMONG TUGUNAN",
+          "reference": "Salmo 84, 9ab-10. 11-12. 13-14",
+          "blocks": [
+            {
+              "type": "response",
+              "text": "Pag-ibig mo’y ipakita,\niligtas kami sa dusa."
+            },
+            {
+              "type": "stanza",
+              "text": "Aking naririnig magmula sa Poon ang sinasalita;\nsinasabi niyang ang mga lingkod n’ya’y magiging payapa,\nkung mangagsisisi at di na babalik sa gawang masama.\nAng nagpaparangal sa pangalan niya’y kanyang ililigtas,\nSa ating lupain ay mananatili ang kanyang paglingap."
+            },
+            {
+              "type": "response",
+              "text": "Pag-ibig mo’y ipakita,\niligtas kami sa dusa."
+            },
+            {
+              "type": "stanza",
+              "text": "Ang pagtatapatan at pag-iibiga’y magdadaup-palad,\nang kapayapaan at ang katwira’y magsasamang ganap.\nSa balat ng lupa’y pawang maghahari yaong pagtatapat,\nat ang katarungan nama’y maghahari mula sa itaas."
+            },
+            {
+              "type": "response",
+              "text": "Pag-ibig mo’y ipakita,\niligtas kami sa dusa."
+            },
+            {
+              "type": "stanza",
+              "text": "Gagawing maunlad ng Panginoong Diyos itong ating buhay,\nang mga halaman sa ating lupai’y bubungang mainam;\nsa harapan niya yaong maghahari’y pawang katarungan,\nmagiging payapa’t susunod ang madla sa kanyang daan."
+            },
+            {
+              "type": "response",
+              "text": "Pag-ibig mo’y ipakita,\niligtas kami sa dusa."
+            }
+          ],
+          "id": "psalm"
+        },
+        {
+          "type": "second",
+          "heading": "IKALAWANG PAGBASA",
+          "reference": "2 Pedro 3, 8-14",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pagbasa mula sa ikalawang sulat ni Apostol San Pedro"
+            },
+            {
+              "type": "paragraph",
+              "text": "Huwag ninyong kalilimutan ito, mga pinakamamahal: sa Panginoon, ang isang araw ay sanlibong taon, at ang sanlibong taon ay isang araw lamang. Ang Panginoon ay hindi nagpapabaya sa kanyang pangako tulad ng inaakala ng ilan. Hindi pa niya tinutupad ang pangakong tulad ng inaakala ng ilan. Hindi pa niya tinutupad ang pangakong iyon alang-alang sa inyo. Binibigyan niya ng pagkakataon ang lahat na makapagsisi at magbalik-loob sa Diyos, sapagkat hindi niya nais na kayo’y mapahamak."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ngunit ang Araw ng Panginoon ay darating na tulad ng isang magnanakaw. Sa araw na yaon, ang kalangitan ay biglang mapaparam na may nakapangingilabot na ugong. Matutupok ang araw, buwan, at mga bituin, at ang lahat sa lupa ay malalantad. Yamang ganito ang magiging wakas ng lahat ng bagay, italaga na ninyo sa kanya ang inyong sarili at mamuhay nang ayon sa kanyang kalooban samantalang hinihintay ninyo ang Araw ng Diyos. Magsikap kayong mabuti upang madali ang pagdating ng Araw na iyon – araw ng pagkatupok ng kalangitan at pagkatunaw sa matinding init ng mga bagay na naroon. Ngunit ayon sa pangako ng Diyos, naghihintay tayo ng mga bagong langit at ng bagong lupa na pinaghaharian ng katarungan."
+            },
+            {
+              "type": "paragraph",
+              "text": "Kaya nga, mga minamahal, samantalang kayo’y naghihintay, sikapin ninyong mamuhay na payapa, walang dungis at kapintasan."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ang Salita ng Diyos."
+            }
+          ],
+          "id": "second"
+        },
+        {
+          "type": "acclamation",
+          "heading": "ALELUYA",
+          "reference": "Lucas 3, 4. 6",
+          "blocks": [
+            {
+              "type": "stanza",
+              "text": "Aleluya! Aleluya!\nDaan ng Poong nar’yan na\nt’wiri’t ihanda sa kanya.\nPagtubos n’ya’y makikita.\nAleluya! Aleluya!"
+            }
+          ],
+          "id": "acclamation"
+        },
+        {
+          "type": "gospel",
+          "heading": "MABUTING BALITA",
+          "reference": "Marcos 1, 1-8",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Ang simula ng Mabuting Balita ng Panginoon ayon kay San Marcos"
+            },
+            {
+              "type": "paragraph",
+              "text": "Ito ang Mabuting Balita tungkol kay Hesukristo na Anak ng Diyos. Nagsimula ito noong matupad ang hula ni Propeta Isaias:"
+            },
+            {
+              "type": "stanza",
+              "text": "“‘Narito ang sugo ko na aking ipadadalang mauuna sa iyo,\nihahanda niya ang iyong daraanan.’\nIto ang sabi ng isang sumisigaw sa ilang:\n‘Ihanda ninyo ang daraanan ng Panginoon,\ntuwirin ninyo ang kanyang mga landas!’”"
+            },
+            {
+              "type": "paragraph",
+              "text": "At dumating nga sa ilang si Juan, nagbibinyag at nangangaral. Sinabi niya sa mga tao, “Pagsisihan ninyo’t talikdan ang inyong mga kasalanan, at pabinyag kayo upang kayo’y patawarin ng Diyos.” Halos lahat ng taga-Judea at taga-Jerusalem ay pumunta kay Juan upang makinig. Ipinahayag nila ang kanilang mga kasalanan at sila’y bininyagan niya sa Ilog Jordan."
+            },
+            {
+              "type": "paragraph",
+              "text": "Hinabing balahibo ng kamelyo ang damit ni Juan at balat ang kanyang pamigkis. Ang kanya namang pagkai’y balang at pulut-pukyutan. Lagi niyang sinasabi sa kanyang pangangaral, “Darating na kasunod ko ang isang makapangyarihan kaysa sa akin: ni hindi ako karapat-dapat magkalag ng tali ng kanyang mga panyapak. Binibinyagan ko kayo sa tubig, ngunit bibinyagan niya kayo sa Espiritu Santo.”"
+            },
+            {
+              "type": "paragraph",
+              "text": "Ang Mabuting Balita ng Panginoon."
+            }
+          ],
+          "id": "gospel"
+        }
+      ],
+      "masses": [
+        {
+          "id": "mass-1",
+          "label": "Second Sunday of Advent (Violet)",
+          "display_label": "Second Sunday of Advent",
+          "vigil": false,
+          "source_url": "https://www.awitatpapuri.com/2026/12/06/linggo-disyembre-6-2026/",
+          "source_date": "2026-12-06",
+          "lectionary_key": "year-b/advent_2_sunday",
+          "sections": [
+            {
+              "type": "first",
+              "heading": "UNANG PAGBASA",
+              "reference": "Isaias 40, 1-5. 9-11",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pagbasa mula sa aklat ni propeta Isaias"
+                },
+                {
+                  "type": "stanza",
+                  "text": "“Aliwin ninyo ang aking bayan,” sabi ng Diyos.\n“Aliwin ninyo sila.”\nInyong ibalita sa bayang Jerusalem,\nna hinango ko na sila sa pagka-alipin;\npagkat nagbayad na sila nang ibayo\nsa pagkakasalang ginawa sa akin.\nMay tinig na sumisigaw:\n“Ipaghanda ang Panginoon ng daan sa ilang;\nisang patag at matuwid na lansangan para sa ating Diyos.\nTambakan ang mga lambak,\npatagin ang mga burol at bundok\nat pantayin ang mga baku-bakong daan.\nMahahayag ang kaningningan ng Panginoon\nat makikita ng lahat.\nSiya mismo ang nagsabi nito.”\nAt ikaw, O Jerusalem,\nmabuting balita ay iyong ihayag.\nIkaw, Sion,\numakyat ka sa tuktok ng bundok.\nIkaw ay sumigaw, huwag kang masisindak, sabihin sa Juda,\n“Narito ang iyong Diyos!”\nDumarating ang Panginoong Makapangyarihan\ntaglay ang gantimpala sa mga hinirang;\nat tulad ng pastol,\nyaong kawan niya ay kakalingain,\nsa sariling bisig.\nyaong mga tupa’y kanyang titipunin;\nsa kanyang kandungan ay pagyayamanin,\nat papatnubayan ang tupang may supling."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ang Salita ng Diyos."
+                }
+              ],
+              "id": "first"
+            },
+            {
+              "type": "psalm",
+              "heading": "SALMONG TUGUNAN",
+              "reference": "Salmo 84, 9ab-10. 11-12. 13-14",
+              "blocks": [
+                {
+                  "type": "response",
+                  "text": "Pag-ibig mo’y ipakita,\niligtas kami sa dusa."
+                },
+                {
+                  "type": "stanza",
+                  "text": "Aking naririnig magmula sa Poon ang sinasalita;\nsinasabi niyang ang mga lingkod n’ya’y magiging payapa,\nkung mangagsisisi at di na babalik sa gawang masama.\nAng nagpaparangal sa pangalan niya’y kanyang ililigtas,\nSa ating lupain ay mananatili ang kanyang paglingap."
+                },
+                {
+                  "type": "response",
+                  "text": "Pag-ibig mo’y ipakita,\niligtas kami sa dusa."
+                },
+                {
+                  "type": "stanza",
+                  "text": "Ang pagtatapatan at pag-iibiga’y magdadaup-palad,\nang kapayapaan at ang katwira’y magsasamang ganap.\nSa balat ng lupa’y pawang maghahari yaong pagtatapat,\nat ang katarungan nama’y maghahari mula sa itaas."
+                },
+                {
+                  "type": "response",
+                  "text": "Pag-ibig mo’y ipakita,\niligtas kami sa dusa."
+                },
+                {
+                  "type": "stanza",
+                  "text": "Gagawing maunlad ng Panginoong Diyos itong ating buhay,\nang mga halaman sa ating lupai’y bubungang mainam;\nsa harapan niya yaong maghahari’y pawang katarungan,\nmagiging payapa’t susunod ang madla sa kanyang daan."
+                },
+                {
+                  "type": "response",
+                  "text": "Pag-ibig mo’y ipakita,\niligtas kami sa dusa."
+                }
+              ],
+              "id": "psalm"
+            },
+            {
+              "type": "second",
+              "heading": "IKALAWANG PAGBASA",
+              "reference": "2 Pedro 3, 8-14",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pagbasa mula sa ikalawang sulat ni Apostol San Pedro"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Huwag ninyong kalilimutan ito, mga pinakamamahal: sa Panginoon, ang isang araw ay sanlibong taon, at ang sanlibong taon ay isang araw lamang. Ang Panginoon ay hindi nagpapabaya sa kanyang pangako tulad ng inaakala ng ilan. Hindi pa niya tinutupad ang pangakong tulad ng inaakala ng ilan. Hindi pa niya tinutupad ang pangakong iyon alang-alang sa inyo. Binibigyan niya ng pagkakataon ang lahat na makapagsisi at magbalik-loob sa Diyos, sapagkat hindi niya nais na kayo’y mapahamak."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ngunit ang Araw ng Panginoon ay darating na tulad ng isang magnanakaw. Sa araw na yaon, ang kalangitan ay biglang mapaparam na may nakapangingilabot na ugong. Matutupok ang araw, buwan, at mga bituin, at ang lahat sa lupa ay malalantad. Yamang ganito ang magiging wakas ng lahat ng bagay, italaga na ninyo sa kanya ang inyong sarili at mamuhay nang ayon sa kanyang kalooban samantalang hinihintay ninyo ang Araw ng Diyos. Magsikap kayong mabuti upang madali ang pagdating ng Araw na iyon – araw ng pagkatupok ng kalangitan at pagkatunaw sa matinding init ng mga bagay na naroon. Ngunit ayon sa pangako ng Diyos, naghihintay tayo ng mga bagong langit at ng bagong lupa na pinaghaharian ng katarungan."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kaya nga, mga minamahal, samantalang kayo’y naghihintay, sikapin ninyong mamuhay na payapa, walang dungis at kapintasan."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ang Salita ng Diyos."
+                }
+              ],
+              "id": "second"
+            },
+            {
+              "type": "acclamation",
+              "heading": "ALELUYA",
+              "reference": "Lucas 3, 4. 6",
+              "blocks": [
+                {
+                  "type": "stanza",
+                  "text": "Aleluya! Aleluya!\nDaan ng Poong nar’yan na\nt’wiri’t ihanda sa kanya.\nPagtubos n’ya’y makikita.\nAleluya! Aleluya!"
+                }
+              ],
+              "id": "acclamation"
+            },
+            {
+              "type": "gospel",
+              "heading": "MABUTING BALITA",
+              "reference": "Marcos 1, 1-8",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Ang simula ng Mabuting Balita ng Panginoon ayon kay San Marcos"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ito ang Mabuting Balita tungkol kay Hesukristo na Anak ng Diyos. Nagsimula ito noong matupad ang hula ni Propeta Isaias:"
+                },
+                {
+                  "type": "stanza",
+                  "text": "“‘Narito ang sugo ko na aking ipadadalang mauuna sa iyo,\nihahanda niya ang iyong daraanan.’\nIto ang sabi ng isang sumisigaw sa ilang:\n‘Ihanda ninyo ang daraanan ng Panginoon,\ntuwirin ninyo ang kanyang mga landas!’”"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "At dumating nga sa ilang si Juan, nagbibinyag at nangangaral. Sinabi niya sa mga tao, “Pagsisihan ninyo’t talikdan ang inyong mga kasalanan, at pabinyag kayo upang kayo’y patawarin ng Diyos.” Halos lahat ng taga-Judea at taga-Jerusalem ay pumunta kay Juan upang makinig. Ipinahayag nila ang kanilang mga kasalanan at sila’y bininyagan niya sa Ilog Jordan."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Hinabing balahibo ng kamelyo ang damit ni Juan at balat ang kanyang pamigkis. Ang kanya namang pagkai’y balang at pulut-pukyutan. Lagi niyang sinasabi sa kanyang pangangaral, “Darating na kasunod ko ang isang makapangyarihan kaysa sa akin: ni hindi ako karapat-dapat magkalag ng tali ng kanyang mga panyapak. Binibinyagan ko kayo sa tubig, ngunit bibinyagan niya kayo sa Espiritu Santo.”"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ang Mabuting Balita ng Panginoon."
+                }
+              ],
+              "id": "gospel"
+            }
+          ],
+          "reading_date": "2026-12-06"
+        }
+      ],
+      "liturgical_id": "advent_2_sunday"
     }
   ],
   "errors": [],
-  "last_attempt": "2026-11-16T00:00:04.875Z"
+  "last_attempt": "2026-11-23T00:58:05.685Z"
 }
