@@ -1,3 +1,32 @@
+@font-face {
+  font-family: "Optima LT Pro";
+  src: url("../assets/fonts/optima/OptimaLTPro-Roman.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Optima LT Pro";
+  src: url("../assets/fonts/optima/OptimaLTPro-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Optima LT Pro";
+  src: url("../assets/fonts/optima/OptimaLTPro-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Optima LT Pro";
+  src: url("../assets/fonts/optima/OptimaLTPro-BoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
 .sunday-readings {
   --reading-paper: #fffefb;
   --reading-wash: var(--color-light);
@@ -462,6 +491,7 @@ html:has(
   margin-bottom: 1.5rem;
 }
 .reading-text {
+  --font-readings: "Optima LT Pro", Optima, sans-serif;
   font-family: var(--font-readings);
   font-size: 22px;
   line-height: 1.65;
