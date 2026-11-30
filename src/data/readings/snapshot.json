@@ -3,276 +3,17 @@
   "source": "awit-at-papuri",
   "mode": "upcoming-celebrations",
   "dates": [
-    "2026-11-29",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-08",
+    "2026-12-13"
   ],
   "records": [
-    {
-      "date": "2026-11-29",
-      "celebration": "First Sunday of Advent",
-      "language": "fil",
-      "origin": "lectionary",
-      "retrieved_at": "2026-11-23T00:58:05.685Z",
-      "source_url": "https://www.awitatpapuri.com/2026/11/29/linggo-nobyembre-29-2026/",
-      "source_date": "2026-11-29",
-      "lectionary_key": "year-b/advent_1_sunday",
-      "selected_mass": "mass-1",
-      "sections": [
-        {
-          "type": "first",
-          "heading": "UNANG PAGBASA",
-          "reference": "Isaias 63, 16b-17. 19b; 64, 2b-7",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Pagbasa mula sa aklat ni propeta Isaias"
-            },
-            {
-              "type": "stanza",
-              "text": "Ikaw lamang, Panginoon,\nang aming pag-asa’t Amang aasahan;\ntanging ikaw lamang\nyaong nagliligtas nitong aming buhay.\nBakit ba, Panginoon,\nkami’y tinulutang maligaw ng landas,\nat ang puso nami’y iyong binayaan\nna maging matigas?\nBalikan mo kami, iyong kaawaan,\nang mga lingkod mo na tanging iyo lamang.\nBuksan mo ang langit\nat ika’y bumaba sa mundong ibabaw,\nat ang mga bundok\nkapag nakita ka’y magsisipangatal.\nWala pang narinig na Diyos na tulad mo,\nwala pang nakita ang sinumang tao;\npagkat ikaw lamang ang Diyos\nna tumulong sa mga lingkod mo\nna buong tiwalang nanalig sa iyo.\nIyong tinatanggap,\nang nagsisikap sa mabuting gawa,\nat ang iyong aral at mga tuntunin ang ginugunita.\nNagagalit ka na’y tuloy pa rin kami sa pagkakasala,\nang ginawa nami’y talagang masama buhat pa nang una.\nAng lahat sa ami’y pawang nagkasala,\nang aming katulad\nkahit anong gawin ay duming di hamak.\nAng nakakawangki ng sinapit nami’y\nmga dahong lagas, sa simoy ng hangi’y\ntinatangay ito at ipinapadpad.\nWala kahit isang dumulog sa iyo\nupang dumalangin, wala kahit isang\nlumapit sa iyo na tulong ay hingin;\nkaya naman dahil sa aming sala’y\nhindi mo kami pinansin.\nGayunman, Panginoon,\naming nalalamang ika’y aming Ama,\nkami’y parang luwad at ikaw ang magpapalayok.\nIkaw ang lumikha\nsa amin, Panginoon, at wala nang iba."
-            },
-            {
-              "type": "paragraph",
-              "text": "Ang Salita ng Diyos."
-            }
-          ],
-          "id": "first"
-        },
-        {
-          "type": "psalm",
-          "heading": "SALMONG TUGUNAN",
-          "reference": "Salmo 79, 2ak at 3b. 15-16. 18-19",
-          "blocks": [
-            {
-              "type": "response",
-              "text": "Akitin mo, Poong mahal,\niligtas kami’t tanglawan."
-            },
-            {
-              "type": "stanza",
-              "text": "Pastol ng Israel, kami ay pakinggan;\nmula sa trono mong may mga kerubin, kami ay tulungan.\nSa taglay mong lakas, kami ay iligtas,\nat tubusin sa hirap!"
-            },
-            {
-              "type": "response",
-              "text": "Akitin mo, Poong mahal,\niligtas kami’t tanglawan."
-            },
-            {
-              "type": "stanza",
-              "text": "Ika’y manumbalik,\nO Diyos na Dakila! Pagmasdan mo kami mula sa itaas,\nat ang punong ito’y muling pagyamanin, at iyong iligtas.\nLumapit ka sana,\nang puno ng ubas na itinanim mo ay iyong iligtas,\nyaong punong iyon na pinalago mo’t iyong pinalakas!"
-            },
-            {
-              "type": "response",
-              "text": "Akitin mo, Poong mahal,\niligtas kami’t tanglawan."
-            },
-            {
-              "type": "stanza",
-              "text": "Ang lingkod mong mahal\nay iyong ingatan,\nyamang hinirang mo ay iyong ipagsanggalang,\niyong palakasin bilang isang bansang makapangyarihan!\nAt kung magkagayon,\nmagbabalik kami’t di na magtataksil sa ‘yo kailanman,\nkami’y pasiglahi’t aming pupurihin ang iyong pangalan."
-            },
-            {
-              "type": "response",
-              "text": "Akitin mo, Poong mahal,\niligtas kami’t tanglawan."
-            }
-          ],
-          "id": "psalm"
-        },
-        {
-          "type": "second",
-          "heading": "IKALAWANG PAGBASA",
-          "reference": "1 Corinto 1, 3-9",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Pagbasa mula sa unang sulat ni Apostol San Pablo sa mga taga-Corinto"
-            },
-            {
-              "type": "paragraph",
-              "text": "Mga kapatid:"
-            },
-            {
-              "type": "paragraph",
-              "text": "Sumainyo nawa ang pagpapala at kapayapaan mula sa Diyos na ating Ama at sa Panginoong Hesukristo."
-            },
-            {
-              "type": "paragraph",
-              "text": "Lagi akong nagpapasalamat sa Diyos dahil sa mga pagpapala niya sa inyo sa pamamagitan ni Kristo Hesus. Sapagkat sa inyong pakikipag-isa sa kanya, kayo’y umunlad sa lahat ng paraan, maging sa pananalita at kaalaman. Ang katotohanang ipinangaral namin tungkol kay Kristo ay malinaw na nakikita sa inyo anupa’t hindi kayo nagkulang sa anumang kaloob na espirituwal, habang hinihintay ninyong mahayag ang ating Panginoong Hesukristo. Kayo’y aalalayan niya hanggang sa wakas upang matagpuan kayong walang kapintasan sa Araw ng ating Panginoong Hesukristo. Tapat ang Diyos na tumawag sa inyo upang kayo’y makipag-isa sa kanyang Anak na si Hesukristong ating Panginoon."
-            },
-            {
-              "type": "paragraph",
-              "text": "Ang Salita ng Diyos."
-            }
-          ],
-          "id": "second"
-        },
-        {
-          "type": "acclamation",
-          "heading": "ALELUYA",
-          "reference": "Salmo 84, 8",
-          "blocks": [
-            {
-              "type": "stanza",
-              "text": "Aleluya! Aleluya!\nPag-ibig mo’y ipakita,\nlingapin kami tuwina,\niligtas kami sa dusa!\nAleluya! Aleluya!"
-            }
-          ],
-          "id": "acclamation"
-        },
-        {
-          "type": "gospel",
-          "heading": "MABUTING BALITA",
-          "reference": "Marcos 13, 33-37",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "text": "Ang Mabuting Balita ng Panginoon ayon kay San Marcos."
-            },
-            {
-              "type": "paragraph",
-              "text": "Noong panahong iyon, sinabi ni Hesus sa kanyang mga alagad: “Mag-ingat kayo at maging handa sapagkat hindi ninyo alam kung kailan ang takdang oras. Katulad nito’y isang taong umalis upang maglakbay sa malayong lupain: ipinababahala ang kanyang tahanan sa mga alipin na binigyan ng kanya-kanyang gawain, at inuutusan ang bantay-pinto na maging laging handa sa kanyang pagdating. Gayon din naman, maging handa kayong lagi, sapagkat hindi ninyo alam kung kailan darating ang puno ng sambahayan – maaaring sa pagdilim, sa hatinggabi, sa madaling-araw, o kaya’y sa umaga – baka sa kanyang biglang pagdating ay maratnan kayong natutulog. Ang sinasabi ko sa inyo’y sinasabi ko sa lahat: Maging handa kayo!”"
-            },
-            {
-              "type": "paragraph",
-              "text": "Ang Mabuting Balita ng Panginoon."
-            }
-          ],
-          "id": "gospel"
-        }
-      ],
-      "masses": [
-        {
-          "id": "mass-1",
-          "label": "First Sunday of Advent (Violet)",
-          "display_label": "First Sunday of Advent",
-          "vigil": false,
-          "source_url": "https://www.awitatpapuri.com/2026/11/29/linggo-nobyembre-29-2026/",
-          "source_date": "2026-11-29",
-          "lectionary_key": "year-b/advent_1_sunday",
-          "sections": [
-            {
-              "type": "first",
-              "heading": "UNANG PAGBASA",
-              "reference": "Isaias 63, 16b-17. 19b; 64, 2b-7",
-              "blocks": [
-                {
-                  "type": "paragraph",
-                  "text": "Pagbasa mula sa aklat ni propeta Isaias"
-                },
-                {
-                  "type": "stanza",
-                  "text": "Ikaw lamang, Panginoon,\nang aming pag-asa’t Amang aasahan;\ntanging ikaw lamang\nyaong nagliligtas nitong aming buhay.\nBakit ba, Panginoon,\nkami’y tinulutang maligaw ng landas,\nat ang puso nami’y iyong binayaan\nna maging matigas?\nBalikan mo kami, iyong kaawaan,\nang mga lingkod mo na tanging iyo lamang.\nBuksan mo ang langit\nat ika’y bumaba sa mundong ibabaw,\nat ang mga bundok\nkapag nakita ka’y magsisipangatal.\nWala pang narinig na Diyos na tulad mo,\nwala pang nakita ang sinumang tao;\npagkat ikaw lamang ang Diyos\nna tumulong sa mga lingkod mo\nna buong tiwalang nanalig sa iyo.\nIyong tinatanggap,\nang nagsisikap sa mabuting gawa,\nat ang iyong aral at mga tuntunin ang ginugunita.\nNagagalit ka na’y tuloy pa rin kami sa pagkakasala,\nang ginawa nami’y talagang masama buhat pa nang una.\nAng lahat sa ami’y pawang nagkasala,\nang aming katulad\nkahit anong gawin ay duming di hamak.\nAng nakakawangki ng sinapit nami’y\nmga dahong lagas, sa simoy ng hangi’y\ntinatangay ito at ipinapadpad.\nWala kahit isang dumulog sa iyo\nupang dumalangin, wala kahit isang\nlumapit sa iyo na tulong ay hingin;\nkaya naman dahil sa aming sala’y\nhindi mo kami pinansin.\nGayunman, Panginoon,\naming nalalamang ika’y aming Ama,\nkami’y parang luwad at ikaw ang magpapalayok.\nIkaw ang lumikha\nsa amin, Panginoon, at wala nang iba."
-                },
-                {
-                  "type": "paragraph",
-                  "text": "Ang Salita ng Diyos."
-                }
-              ],
-              "id": "first"
-            },
-            {
-              "type": "psalm",
-              "heading": "SALMONG TUGUNAN",
-              "reference": "Salmo 79, 2ak at 3b. 15-16. 18-19",
-              "blocks": [
-                {
-                  "type": "response",
-                  "text": "Akitin mo, Poong mahal,\niligtas kami’t tanglawan."
-                },
-                {
-                  "type": "stanza",
-                  "text": "Pastol ng Israel, kami ay pakinggan;\nmula sa trono mong may mga kerubin, kami ay tulungan.\nSa taglay mong lakas, kami ay iligtas,\nat tubusin sa hirap!"
-                },
-                {
-                  "type": "response",
-                  "text": "Akitin mo, Poong mahal,\niligtas kami’t tanglawan."
-                },
-                {
-                  "type": "stanza",
-                  "text": "Ika’y manumbalik,\nO Diyos na Dakila! Pagmasdan mo kami mula sa itaas,\nat ang punong ito’y muling pagyamanin, at iyong iligtas.\nLumapit ka sana,\nang puno ng ubas na itinanim mo ay iyong iligtas,\nyaong punong iyon na pinalago mo’t iyong pinalakas!"
-                },
-                {
-                  "type": "response",
-                  "text": "Akitin mo, Poong mahal,\niligtas kami’t tanglawan."
-                },
-                {
-                  "type": "stanza",
-                  "text": "Ang lingkod mong mahal\nay iyong ingatan,\nyamang hinirang mo ay iyong ipagsanggalang,\niyong palakasin bilang isang bansang makapangyarihan!\nAt kung magkagayon,\nmagbabalik kami’t di na magtataksil sa ‘yo kailanman,\nkami’y pasiglahi’t aming pupurihin ang iyong pangalan."
-                },
-                {
-                  "type": "response",
-                  "text": "Akitin mo, Poong mahal,\niligtas kami’t tanglawan."
-                }
-              ],
-              "id": "psalm"
-            },
-            {
-              "type": "second",
-              "heading": "IKALAWANG PAGBASA",
-              "reference": "1 Corinto 1, 3-9",
-              "blocks": [
-                {
-                  "type": "paragraph",
-                  "text": "Pagbasa mula sa unang sulat ni Apostol San Pablo sa mga taga-Corinto"
-                },
-                {
-                  "type": "paragraph",
-                  "text": "Mga kapatid:"
-                },
-                {
-                  "type": "paragraph",
-                  "text": "Sumainyo nawa ang pagpapala at kapayapaan mula sa Diyos na ating Ama at sa Panginoong Hesukristo."
-                },
-                {
-                  "type": "paragraph",
-                  "text": "Lagi akong nagpapasalamat sa Diyos dahil sa mga pagpapala niya sa inyo sa pamamagitan ni Kristo Hesus. Sapagkat sa inyong pakikipag-isa sa kanya, kayo’y umunlad sa lahat ng paraan, maging sa pananalita at kaalaman. Ang katotohanang ipinangaral namin tungkol kay Kristo ay malinaw na nakikita sa inyo anupa’t hindi kayo nagkulang sa anumang kaloob na espirituwal, habang hinihintay ninyong mahayag ang ating Panginoong Hesukristo. Kayo’y aalalayan niya hanggang sa wakas upang matagpuan kayong walang kapintasan sa Araw ng ating Panginoong Hesukristo. Tapat ang Diyos na tumawag sa inyo upang kayo’y makipag-isa sa kanyang Anak na si Hesukristong ating Panginoon."
-                },
-                {
-                  "type": "paragraph",
-                  "text": "Ang Salita ng Diyos."
-                }
-              ],
-              "id": "second"
-            },
-            {
-              "type": "acclamation",
-              "heading": "ALELUYA",
-              "reference": "Salmo 84, 8",
-              "blocks": [
-                {
-                  "type": "stanza",
-                  "text": "Aleluya! Aleluya!\nPag-ibig mo’y ipakita,\nlingapin kami tuwina,\niligtas kami sa dusa!\nAleluya! Aleluya!"
-                }
-              ],
-              "id": "acclamation"
-            },
-            {
-              "type": "gospel",
-              "heading": "MABUTING BALITA",
-              "reference": "Marcos 13, 33-37",
-              "blocks": [
-                {
-                  "type": "paragraph",
-                  "text": "Ang Mabuting Balita ng Panginoon ayon kay San Marcos."
-                },
-                {
-                  "type": "paragraph",
-                  "text": "Noong panahong iyon, sinabi ni Hesus sa kanyang mga alagad: “Mag-ingat kayo at maging handa sapagkat hindi ninyo alam kung kailan ang takdang oras. Katulad nito’y isang taong umalis upang maglakbay sa malayong lupain: ipinababahala ang kanyang tahanan sa mga alipin na binigyan ng kanya-kanyang gawain, at inuutusan ang bantay-pinto na maging laging handa sa kanyang pagdating. Gayon din naman, maging handa kayong lagi, sapagkat hindi ninyo alam kung kailan darating ang puno ng sambahayan – maaaring sa pagdilim, sa hatinggabi, sa madaling-araw, o kaya’y sa umaga – baka sa kanyang biglang pagdating ay maratnan kayong natutulog. Ang sinasabi ko sa inyo’y sinasabi ko sa lahat: Maging handa kayo!”"
-                },
-                {
-                  "type": "paragraph",
-                  "text": "Ang Mabuting Balita ng Panginoon."
-                }
-              ],
-              "id": "gospel"
-            }
-          ],
-          "reading_date": "2026-11-29"
-        }
-      ],
-      "liturgical_id": "advent_1_sunday"
-    },
     {
       "date": "2026-12-06",
       "celebration": "Second Sunday of Advent",
       "language": "fil",
       "origin": "lectionary",
-      "retrieved_at": "2026-11-23T00:58:05.685Z",
+      "retrieved_at": "2026-11-30T02:00:03.908Z",
       "source_url": "https://www.awitatpapuri.com/2026/12/06/linggo-disyembre-6-2026/",
       "source_date": "2026-12-06",
       "lectionary_key": "year-b/advent_2_sunday",
@@ -550,8 +291,552 @@
         }
       ],
       "liturgical_id": "advent_2_sunday"
+    },
+    {
+      "date": "2026-12-08",
+      "celebration": "The Immaculate Conception of the Blessed Virgin Mary, Patroness of the Philippines",
+      "language": "fil",
+      "origin": "lectionary",
+      "retrieved_at": "2026-11-30T02:00:03.908Z",
+      "source_url": "https://www.awitatpapuri.com/2026/12/08/martes-disyembre-8-2026/",
+      "source_date": "2026-12-08",
+      "lectionary_key": "saints/immaculate_conception_of_the_blessed_virgin_mary",
+      "selected_mass": "mass-1",
+      "sections": [
+        {
+          "type": "first",
+          "heading": "UNANG PAGBASA",
+          "reference": "Genesis 3, 9-15. 20",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pagbasa mula sa aklat ng Genesis"
+            },
+            {
+              "type": "stanza",
+              "text": "Pagkakain ni Adan sa bunga ng puno, tinawag siya ng Panginoon at tinanong,\n“Saan ka naroon?”\n“Natakot po ako nang marinig ko kayong nasa hardin; nagtago po ako sapagkat ako’y hubad,” tugon ng lalaki.\n“Sinong may sabi sa iyong hubad ka?” tanong ng Diyos. “Bakit kumain ka ba ng bungang ipinagbabawal ko?”\n“Kasi, pinakain po ako ng babaing ibinigay ninyo sa akin,” tugon ng lalaki.\n“Bakit mo naman ginawa iyon?” tanong ng Diyos sa babae.\n“Mangyari po’y nilinlang ako ng ahas, kaya ako natuksong kumain,” tugon naman niya."
+            },
+            {
+              "type": "stanza",
+              "text": "At sinabi ng Panginoon sa ahas:\n“Sa iyong ginawa’y may parusang dapat, na tanging ikaw lang yaong magdaranas; ikaw ay gagapang, ang hatol kong gawad, at alikabok ang pagkaing dapat. Kayo ng babae’y laging mag-aaway, binhi mo’t binhi niya’y laging maglalaban. Ito ang dudurog ng ulo mong iyan, at ang sakong niya’y ikaw ang tutuklaw.” Eva ang itinawag ni Adan sa kanyang asawa, sapagkat ito ang ina ng sangkatauhan."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ang Salita ng Diyos."
+            }
+          ],
+          "id": "first"
+        },
+        {
+          "type": "psalm",
+          "heading": "SALMONG TUGUNAN",
+          "reference": "Salmo 97, 1. 2-3ab. 3kd-4",
+          "blocks": [
+            {
+              "type": "response",
+              "text": "Umawit sa D’yos ng awa,\nang gawain n’ya’y dakila."
+            },
+            {
+              "type": "stanza",
+              "text": "Umawit ng bagong awit at sa Poon ay ialay,\npagkat yaong ginawa n’ya ay kahanga-hangang tunay!\nSa sariling lakas niya at taglay na kabanalan,\nwalang hirap na natamo yaong hangad na tagumpay."
+            },
+            {
+              "type": "response",
+              "text": "Umawit sa D’yos ng awa,\nang gawain n’ya’y dakila."
+            },
+            {
+              "type": "stanza",
+              "text": "Ang tagumpay niyang ito’y siya na rin ang naghayag,\nsa harap ng mga bansa’y nahayag ang pagliligtas.\nAng pangako sa Israel lubos niyang tinupad."
+            },
+            {
+              "type": "response",
+              "text": "Umawit sa D’yos ng awa,\nang gawain n’ya’y dakila."
+            },
+            {
+              "type": "stanza",
+              "text": "Tapat siya sa kanila at ang pag-ibig ay wagas.\nAng tagumpay ng ating Diyos kahit saan ay namalas!\nMagkaingay na may galak, yaong lahat sa daigdig;\nang Poon ay buong galak na purihin sa pag-awit!"
+            },
+            {
+              "type": "response",
+              "text": "Umawit sa D’yos ng awa,\nang gawain n’ya’y dakila."
+            }
+          ],
+          "id": "psalm"
+        },
+        {
+          "type": "second",
+          "heading": "IKALAWANG PAGBASA",
+          "reference": "Efeso 1, 3-6. 11-12",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pagbasa mula sa sulat ni Apostol San Pablo sa mga taga-Efeso"
+            },
+            {
+              "type": "paragraph",
+              "text": "Magpasalamat tayo sa Diyos at Ama ng ating Panginoong Hesukristo! Pinagkalooban niya tayo ng lahat ng pagpapalang espirituwal dahil sa ating pakikipag-isa kay Kristo. At sa atin ngang pakikipag-isang ito, hinirang na niya tayo bago pa nilikha ang sanlibutan upang maging banal at walang kapintasan sa harapan niya. Dahil sa pag-ibig ng Diyos, tayo’y kanyang itinalaga upang maging mga anak niya sa pamamagitan ni Hesukristo. Iyan ang kanyang layunin at kalooban. Purihin natin siya dahil sa kanyang kahanga-hangang pagkalinga sa atin sa pamamagitan ng kanyang minamahal na Anak!"
+            },
+            {
+              "type": "paragraph",
+              "text": "At dahil kay Kristo, kami’y naging bayan ng Diyos na nagsagawa ng lahat ng bagay ayon sa kanyang panukala at kalooban. Nangyari ito nang kami’y hirangin niya noon pang una – kaming mga unang umasa kay Kristo – sa lalong ikadadakila niya."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ang Salita ng Diyos."
+            }
+          ],
+          "id": "second"
+        },
+        {
+          "type": "acclamation",
+          "heading": "ALELUYA",
+          "reference": "Lucas 1, 28",
+          "blocks": [
+            {
+              "type": "stanza",
+              "text": "Aleluya! Aleluya!\nAba, Ginoong Maria,\nnapupuno ka ng grasya,\nD’yos ay kapiling mo t’wina.\nAleluya! Aleluya!"
+            }
+          ],
+          "id": "acclamation"
+        },
+        {
+          "type": "gospel",
+          "heading": "MABUTING BALITA",
+          "reference": "Lucas 1, 26-38",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Ang Mabuting Balita ng Panginoon ayon kay San Lucas"
+            },
+            {
+              "type": "paragraph",
+              "text": "Noong panahong iyon, ang anghel Gabriel ay sinugo ng Diyos sa Nazaret, Galilea, sa isang dalaga na ang pangala’y Maria. Siya’y nakatakdang ikasal kay Jose, isang lalaki buhat sa lipi ni Haring David. Paglapit ng anghel sa kinaroroonan ng dalaga, binati niya ito. “Matuwa ka! Ikaw ay kalugod-lugod sa Diyos,” wika niya. “Sumasaiyo ang Panginoon!” Nagulumihanan si Maria sa gayong pangungusap, at inisip niyang mabuti kung ano ang kahulugan niyon. Kaya’t sinabi sa kanya ng anghel, “Huwag kang matakot, Maria, sapagkat kinalulugdan ka ng Diyos. Makinig ka! Ikaw ay maglilihi at manganganak ng isang lalaki, at siya’y tatawagin mong Hesus. Magiging dakila siya, at tatawaging Anak ng Kataas-taasan. Ibibigay sa kanya ng Panginoong Diyos ang trono ng kanyang amang si David. Maghahari siya sa angkan ni Jacob magpakailanman, at ang kanyang paghahari ay walang hanggan.”"
+            },
+            {
+              "type": "paragraph",
+              "text": "“Paanong mangyayari ito, gayong ako’y dalaga?” tanong ni Maria. Sumagot ang anghel, “Bababa sa iyo ang Espiritu Santo, at lililiman ka ng kapangyarihan ng Kataas-taasan. Kaya’t banal ang ipanganganak mo at tatawaging Anak ng Diyos. Natatandaan mo ang iyong kamag-anak na si Elisabet? Alam ng lahat na siya’y baog, ngunit naglihi siya sa kabila ng kanyang katandaan. At ngayo’y ikaanim na buwan na ng kanyang pagdadalantao – sapagkat walang hindi mapangyayari ang Diyos.”"
+            },
+            {
+              "type": "paragraph",
+              "text": "Sumagot si Maria, “Ako’y alipin ng Panginoon. Mangyari sa akin ang iyong sinabi.” At nilisan siya ng anghel."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ang Mabuting Balita ng Panginoon."
+            }
+          ],
+          "id": "gospel"
+        }
+      ],
+      "masses": [
+        {
+          "id": "mass-1",
+          "label": "Principal Patroness of the Philippines (White)",
+          "display_label": "Principal Patroness of the Philippines",
+          "vigil": false,
+          "source_url": "https://www.awitatpapuri.com/2026/12/08/martes-disyembre-8-2026/",
+          "source_date": "2026-12-08",
+          "lectionary_key": "saints/immaculate_conception_of_the_blessed_virgin_mary",
+          "sections": [
+            {
+              "type": "first",
+              "heading": "UNANG PAGBASA",
+              "reference": "Genesis 3, 9-15. 20",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pagbasa mula sa aklat ng Genesis"
+                },
+                {
+                  "type": "stanza",
+                  "text": "Pagkakain ni Adan sa bunga ng puno, tinawag siya ng Panginoon at tinanong,\n“Saan ka naroon?”\n“Natakot po ako nang marinig ko kayong nasa hardin; nagtago po ako sapagkat ako’y hubad,” tugon ng lalaki.\n“Sinong may sabi sa iyong hubad ka?” tanong ng Diyos. “Bakit kumain ka ba ng bungang ipinagbabawal ko?”\n“Kasi, pinakain po ako ng babaing ibinigay ninyo sa akin,” tugon ng lalaki.\n“Bakit mo naman ginawa iyon?” tanong ng Diyos sa babae.\n“Mangyari po’y nilinlang ako ng ahas, kaya ako natuksong kumain,” tugon naman niya."
+                },
+                {
+                  "type": "stanza",
+                  "text": "At sinabi ng Panginoon sa ahas:\n“Sa iyong ginawa’y may parusang dapat, na tanging ikaw lang yaong magdaranas; ikaw ay gagapang, ang hatol kong gawad, at alikabok ang pagkaing dapat. Kayo ng babae’y laging mag-aaway, binhi mo’t binhi niya’y laging maglalaban. Ito ang dudurog ng ulo mong iyan, at ang sakong niya’y ikaw ang tutuklaw.” Eva ang itinawag ni Adan sa kanyang asawa, sapagkat ito ang ina ng sangkatauhan."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ang Salita ng Diyos."
+                }
+              ],
+              "id": "first"
+            },
+            {
+              "type": "psalm",
+              "heading": "SALMONG TUGUNAN",
+              "reference": "Salmo 97, 1. 2-3ab. 3kd-4",
+              "blocks": [
+                {
+                  "type": "response",
+                  "text": "Umawit sa D’yos ng awa,\nang gawain n’ya’y dakila."
+                },
+                {
+                  "type": "stanza",
+                  "text": "Umawit ng bagong awit at sa Poon ay ialay,\npagkat yaong ginawa n’ya ay kahanga-hangang tunay!\nSa sariling lakas niya at taglay na kabanalan,\nwalang hirap na natamo yaong hangad na tagumpay."
+                },
+                {
+                  "type": "response",
+                  "text": "Umawit sa D’yos ng awa,\nang gawain n’ya’y dakila."
+                },
+                {
+                  "type": "stanza",
+                  "text": "Ang tagumpay niyang ito’y siya na rin ang naghayag,\nsa harap ng mga bansa’y nahayag ang pagliligtas.\nAng pangako sa Israel lubos niyang tinupad."
+                },
+                {
+                  "type": "response",
+                  "text": "Umawit sa D’yos ng awa,\nang gawain n’ya’y dakila."
+                },
+                {
+                  "type": "stanza",
+                  "text": "Tapat siya sa kanila at ang pag-ibig ay wagas.\nAng tagumpay ng ating Diyos kahit saan ay namalas!\nMagkaingay na may galak, yaong lahat sa daigdig;\nang Poon ay buong galak na purihin sa pag-awit!"
+                },
+                {
+                  "type": "response",
+                  "text": "Umawit sa D’yos ng awa,\nang gawain n’ya’y dakila."
+                }
+              ],
+              "id": "psalm"
+            },
+            {
+              "type": "second",
+              "heading": "IKALAWANG PAGBASA",
+              "reference": "Efeso 1, 3-6. 11-12",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pagbasa mula sa sulat ni Apostol San Pablo sa mga taga-Efeso"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Magpasalamat tayo sa Diyos at Ama ng ating Panginoong Hesukristo! Pinagkalooban niya tayo ng lahat ng pagpapalang espirituwal dahil sa ating pakikipag-isa kay Kristo. At sa atin ngang pakikipag-isang ito, hinirang na niya tayo bago pa nilikha ang sanlibutan upang maging banal at walang kapintasan sa harapan niya. Dahil sa pag-ibig ng Diyos, tayo’y kanyang itinalaga upang maging mga anak niya sa pamamagitan ni Hesukristo. Iyan ang kanyang layunin at kalooban. Purihin natin siya dahil sa kanyang kahanga-hangang pagkalinga sa atin sa pamamagitan ng kanyang minamahal na Anak!"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "At dahil kay Kristo, kami’y naging bayan ng Diyos na nagsagawa ng lahat ng bagay ayon sa kanyang panukala at kalooban. Nangyari ito nang kami’y hirangin niya noon pang una – kaming mga unang umasa kay Kristo – sa lalong ikadadakila niya."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ang Salita ng Diyos."
+                }
+              ],
+              "id": "second"
+            },
+            {
+              "type": "acclamation",
+              "heading": "ALELUYA",
+              "reference": "Lucas 1, 28",
+              "blocks": [
+                {
+                  "type": "stanza",
+                  "text": "Aleluya! Aleluya!\nAba, Ginoong Maria,\nnapupuno ka ng grasya,\nD’yos ay kapiling mo t’wina.\nAleluya! Aleluya!"
+                }
+              ],
+              "id": "acclamation"
+            },
+            {
+              "type": "gospel",
+              "heading": "MABUTING BALITA",
+              "reference": "Lucas 1, 26-38",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Ang Mabuting Balita ng Panginoon ayon kay San Lucas"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Noong panahong iyon, ang anghel Gabriel ay sinugo ng Diyos sa Nazaret, Galilea, sa isang dalaga na ang pangala’y Maria. Siya’y nakatakdang ikasal kay Jose, isang lalaki buhat sa lipi ni Haring David. Paglapit ng anghel sa kinaroroonan ng dalaga, binati niya ito. “Matuwa ka! Ikaw ay kalugod-lugod sa Diyos,” wika niya. “Sumasaiyo ang Panginoon!” Nagulumihanan si Maria sa gayong pangungusap, at inisip niyang mabuti kung ano ang kahulugan niyon. Kaya’t sinabi sa kanya ng anghel, “Huwag kang matakot, Maria, sapagkat kinalulugdan ka ng Diyos. Makinig ka! Ikaw ay maglilihi at manganganak ng isang lalaki, at siya’y tatawagin mong Hesus. Magiging dakila siya, at tatawaging Anak ng Kataas-taasan. Ibibigay sa kanya ng Panginoong Diyos ang trono ng kanyang amang si David. Maghahari siya sa angkan ni Jacob magpakailanman, at ang kanyang paghahari ay walang hanggan.”"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "“Paanong mangyayari ito, gayong ako’y dalaga?” tanong ni Maria. Sumagot ang anghel, “Bababa sa iyo ang Espiritu Santo, at lililiman ka ng kapangyarihan ng Kataas-taasan. Kaya’t banal ang ipanganganak mo at tatawaging Anak ng Diyos. Natatandaan mo ang iyong kamag-anak na si Elisabet? Alam ng lahat na siya’y baog, ngunit naglihi siya sa kabila ng kanyang katandaan. At ngayo’y ikaanim na buwan na ng kanyang pagdadalantao – sapagkat walang hindi mapangyayari ang Diyos.”"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Sumagot si Maria, “Ako’y alipin ng Panginoon. Mangyari sa akin ang iyong sinabi.” At nilisan siya ng anghel."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ang Mabuting Balita ng Panginoon."
+                }
+              ],
+              "id": "gospel"
+            }
+          ],
+          "reading_date": "2026-12-08"
+        }
+      ],
+      "liturgical_id": "immaculate_conception_of_the_blessed_virgin_mary"
+    },
+    {
+      "date": "2026-12-13",
+      "celebration": "Third Sunday of Advent",
+      "language": "fil",
+      "origin": "lectionary",
+      "retrieved_at": "2026-11-30T02:00:03.908Z",
+      "source_url": "https://www.awitatpapuri.com/2026/12/13/linggo-disyembre-13-2026/",
+      "source_date": "2026-12-13",
+      "lectionary_key": "year-b/advent_3_sunday",
+      "selected_mass": "mass-1",
+      "sections": [
+        {
+          "type": "first",
+          "heading": "UNANG PAGBASA",
+          "reference": "Isaias 61, 1-2a. 10-11",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pagbasa mula sa aklat ni propeta Isaias"
+            },
+            {
+              "type": "stanza",
+              "text": "Pinuspos ako ng Panginoon\nng kanyang Espiritu.\nHinirang niya ako\nupang ang magandang balita’y\ndalhin sa mahihirap,\npagalingin ang sugat ng puso,\npalayain ang mga bihag at bilanggo.\nSinugo niya ako,\nupang ibalitang ngayo’y panahon nang\niligtas ng Panginoon yaong mga tao na hinirang niya.\nAt ang Jerusalem\nsa ginawang ito’y pawang malulugod,\nanaki’y dalagang gayak ay pangkasal,\nsiya’y parang dinamtan\nng kaligtasan at pagtatagumpay.\nKung paanong ang binhi\nay tiyak na tutubo at sisibol,\ngayun ang pagliligtas ng Panginoon\nsa bayang kanyang hinirang.\nDahil dito, lahat ng bansa\nay magpupuri sa kanya."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ang Salita ng Diyos."
+            }
+          ],
+          "id": "first"
+        },
+        {
+          "type": "psalm",
+          "heading": "SALMONG TUGUNAN",
+          "reference": "Lucas 1, 46-48. 49-50. 53-54",
+          "blocks": [
+            {
+              "type": "response",
+              "text": "Sa Poong D’yos malulugod\nang hinirang niyang lungsod."
+            },
+            {
+              "type": "stanza",
+              "text": "Ang puso ko’y nagpupuri sa Panginoon,\nat nagagalak ang aking espiritu\ndahil sa Diyos na aking Tagapagligtas.\nSapagkat nilingap niya ang kanyang abang alipin!\nAt mula ngayon, ako’y tatawaging mapalad ng lahat ng salinlahi."
+            },
+            {
+              "type": "response",
+              "text": "Sa Poong D’yos malulugod\nang hinirang niyang lungsod."
+            },
+            {
+              "type": "stanza",
+              "text": "Dahil sa mga dakilang bagay\nna ginawa sa akin ng Makapangyarihan –\nBanal ang kanyang pangalan!\nKinahahabagan niya ang mga may takot sa kanya,\nsa lahat ng sali’t saling lahi."
+            },
+            {
+              "type": "response",
+              "text": "Sa Poong D’yos malulugod\nang hinirang niyang lungsod."
+            },
+            {
+              "type": "stanza",
+              "text": "Binusog niya ng mabubuting bagay ang mga nagugutom,\nat pinalayas niyang wala ni anuman ang mayayaman.\nTinulungan niya ang kanyang bayang Israel,\nbilang pagtupad sa pangako niya sa ating mga magulang."
+            },
+            {
+              "type": "response",
+              "text": "Sa Poong D’yos malulugod\nang hinirang niyang lungsod."
+            }
+          ],
+          "id": "psalm"
+        },
+        {
+          "type": "second",
+          "heading": "IKALAWANG PAGBASA",
+          "reference": "1 Tesalonica 5, 16-24",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pagbasa mula sa unang sulat ni Apostol San Pablo sa mga taga-Tesalonica"
+            },
+            {
+              "type": "stanza",
+              "text": "Mga kapatid:\nMagalak kayong lagi; maging matiyaga sa pananalangin. Ipagpasalamat ninyo sa pangalan ni Kristo Hesus ang lahat ng pangyayari, sapagkat yaon ang ibig ng Diyos."
+            },
+            {
+              "type": "paragraph",
+              "text": "Huwag ninyong hadlangan ang Espiritu Santo. Huwag ninyong hamakin ang anumang pahayag mula sa Diyos. Suriin ninyo ang lahat ng bagay at pulutin ang mabuti. Lumayo kayo sa lahat ng uri ng kasamaan. Nawa’y lubusan kayong pabanalin ng Diyos na siyang nagbibigay ng kapayapaan. At nawa’y panatilihin niyang walang kapintasan ang buo ninyong katauhan – ang espiritu, kaluluwa, at katawan – hanggang sa pagparito ng ating Panginoong Hesukristo. Tapat ang tumawag sa inyo, at gagawin niya ang mga bagay na ito."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ang Salita ng Diyos."
+            }
+          ],
+          "id": "second"
+        },
+        {
+          "type": "acclamation",
+          "heading": "ALELUYA",
+          "reference": "Isaias 61, 1",
+          "blocks": [
+            {
+              "type": "stanza",
+              "text": "Aleluya! Aleluya!\nEspiritu ng Maykapal\nnasa akin upang hat’dan\nang mga dukha ng aral.\nAleluya! Aleluya!"
+            }
+          ],
+          "id": "acclamation"
+        },
+        {
+          "type": "gospel",
+          "heading": "MABUTING BALITA",
+          "reference": "Juan 1, 6-8. 19-28",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Ang Mabuting Balita ng Panginoon ayon kay San Juan"
+            },
+            {
+              "type": "paragraph",
+              "text": "Sinugo ng Diyos ang isang tao na nagngangalang Juan. Naparito siya upang magpatotoo tungkol sa ilaw at manalig sa ilaw ang lahat dahil sa patotoo niya. Hindi siya ang ilaw kundi naparito siya upang magpatotoo tungkol sa ilaw."
+            },
+            {
+              "type": "stanza",
+              "text": "Nang suguin ng mga Judio sa Jerusalem ang ilang saserdote at Levita upang itanong kung sino siya, sinabi ni Juan ang katotohanan. Sinabi niyang hindi siya ang Mesias. “Kung gayo’y sino ka?” tanong nila. “Ikaw ba si Elias?” “Hindi po,” tugon niya. “Ikaw ba ang Propetang hinihintay namin?” Sumagot siya, “Hindi po.” “Sino ka kung gayun?” tanong nila uli. “Sabihin mo sa amin para masabi namin sa mga nagsugo sa amin. Ano ang masasabi mo tungkol sa iyong sarili?” Sumagot si Juan, “Ako\n‘Ang tinig ng isang sumisigaw sa ilang:\nTuwirin ninyo ang daraanan ng Panginoon!’”\nAng Propeta Isaias ang maysabi nito."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ang mga nagtanong ay sugo ng mga Pariseo. Muli nilang tinanong si Juan, “Bakit ka nagbibinyag, hindi pala naman ikaw ang Mesiyas, ni si Elias, ni ang Propeta?” Sumagot siya, “Ako’y nagbibinyag sa tubig, ngunit nasa gitna ninyo ang isang hindi ninyo nakikilala. Siya ang susunod sa akin, subalit hindi ako karapat-dapat magkalag man lamang ng tali ng kanyang panyapak.” Ito’y nangyari sa Betania, sa ibayo ng Jordan na pinagbibinyagan ni Juan."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ang Mabuting Balita ng Panginoon."
+            }
+          ],
+          "id": "gospel"
+        }
+      ],
+      "masses": [
+        {
+          "id": "mass-1",
+          "label": "Third Sunday of Advent (Rose or Violet)",
+          "display_label": "Third Sunday of Advent",
+          "vigil": false,
+          "source_url": "https://www.awitatpapuri.com/2026/12/13/linggo-disyembre-13-2026/",
+          "source_date": "2026-12-13",
+          "lectionary_key": "year-b/advent_3_sunday",
+          "sections": [
+            {
+              "type": "first",
+              "heading": "UNANG PAGBASA",
+              "reference": "Isaias 61, 1-2a. 10-11",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pagbasa mula sa aklat ni propeta Isaias"
+                },
+                {
+                  "type": "stanza",
+                  "text": "Pinuspos ako ng Panginoon\nng kanyang Espiritu.\nHinirang niya ako\nupang ang magandang balita’y\ndalhin sa mahihirap,\npagalingin ang sugat ng puso,\npalayain ang mga bihag at bilanggo.\nSinugo niya ako,\nupang ibalitang ngayo’y panahon nang\niligtas ng Panginoon yaong mga tao na hinirang niya.\nAt ang Jerusalem\nsa ginawang ito’y pawang malulugod,\nanaki’y dalagang gayak ay pangkasal,\nsiya’y parang dinamtan\nng kaligtasan at pagtatagumpay.\nKung paanong ang binhi\nay tiyak na tutubo at sisibol,\ngayun ang pagliligtas ng Panginoon\nsa bayang kanyang hinirang.\nDahil dito, lahat ng bansa\nay magpupuri sa kanya."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ang Salita ng Diyos."
+                }
+              ],
+              "id": "first"
+            },
+            {
+              "type": "psalm",
+              "heading": "SALMONG TUGUNAN",
+              "reference": "Lucas 1, 46-48. 49-50. 53-54",
+              "blocks": [
+                {
+                  "type": "response",
+                  "text": "Sa Poong D’yos malulugod\nang hinirang niyang lungsod."
+                },
+                {
+                  "type": "stanza",
+                  "text": "Ang puso ko’y nagpupuri sa Panginoon,\nat nagagalak ang aking espiritu\ndahil sa Diyos na aking Tagapagligtas.\nSapagkat nilingap niya ang kanyang abang alipin!\nAt mula ngayon, ako’y tatawaging mapalad ng lahat ng salinlahi."
+                },
+                {
+                  "type": "response",
+                  "text": "Sa Poong D’yos malulugod\nang hinirang niyang lungsod."
+                },
+                {
+                  "type": "stanza",
+                  "text": "Dahil sa mga dakilang bagay\nna ginawa sa akin ng Makapangyarihan –\nBanal ang kanyang pangalan!\nKinahahabagan niya ang mga may takot sa kanya,\nsa lahat ng sali’t saling lahi."
+                },
+                {
+                  "type": "response",
+                  "text": "Sa Poong D’yos malulugod\nang hinirang niyang lungsod."
+                },
+                {
+                  "type": "stanza",
+                  "text": "Binusog niya ng mabubuting bagay ang mga nagugutom,\nat pinalayas niyang wala ni anuman ang mayayaman.\nTinulungan niya ang kanyang bayang Israel,\nbilang pagtupad sa pangako niya sa ating mga magulang."
+                },
+                {
+                  "type": "response",
+                  "text": "Sa Poong D’yos malulugod\nang hinirang niyang lungsod."
+                }
+              ],
+              "id": "psalm"
+            },
+            {
+              "type": "second",
+              "heading": "IKALAWANG PAGBASA",
+              "reference": "1 Tesalonica 5, 16-24",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pagbasa mula sa unang sulat ni Apostol San Pablo sa mga taga-Tesalonica"
+                },
+                {
+                  "type": "stanza",
+                  "text": "Mga kapatid:\nMagalak kayong lagi; maging matiyaga sa pananalangin. Ipagpasalamat ninyo sa pangalan ni Kristo Hesus ang lahat ng pangyayari, sapagkat yaon ang ibig ng Diyos."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Huwag ninyong hadlangan ang Espiritu Santo. Huwag ninyong hamakin ang anumang pahayag mula sa Diyos. Suriin ninyo ang lahat ng bagay at pulutin ang mabuti. Lumayo kayo sa lahat ng uri ng kasamaan. Nawa’y lubusan kayong pabanalin ng Diyos na siyang nagbibigay ng kapayapaan. At nawa’y panatilihin niyang walang kapintasan ang buo ninyong katauhan – ang espiritu, kaluluwa, at katawan – hanggang sa pagparito ng ating Panginoong Hesukristo. Tapat ang tumawag sa inyo, at gagawin niya ang mga bagay na ito."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ang Salita ng Diyos."
+                }
+              ],
+              "id": "second"
+            },
+            {
+              "type": "acclamation",
+              "heading": "ALELUYA",
+              "reference": "Isaias 61, 1",
+              "blocks": [
+                {
+                  "type": "stanza",
+                  "text": "Aleluya! Aleluya!\nEspiritu ng Maykapal\nnasa akin upang hat’dan\nang mga dukha ng aral.\nAleluya! Aleluya!"
+                }
+              ],
+              "id": "acclamation"
+            },
+            {
+              "type": "gospel",
+              "heading": "MABUTING BALITA",
+              "reference": "Juan 1, 6-8. 19-28",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Ang Mabuting Balita ng Panginoon ayon kay San Juan"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Sinugo ng Diyos ang isang tao na nagngangalang Juan. Naparito siya upang magpatotoo tungkol sa ilaw at manalig sa ilaw ang lahat dahil sa patotoo niya. Hindi siya ang ilaw kundi naparito siya upang magpatotoo tungkol sa ilaw."
+                },
+                {
+                  "type": "stanza",
+                  "text": "Nang suguin ng mga Judio sa Jerusalem ang ilang saserdote at Levita upang itanong kung sino siya, sinabi ni Juan ang katotohanan. Sinabi niyang hindi siya ang Mesias. “Kung gayo’y sino ka?” tanong nila. “Ikaw ba si Elias?” “Hindi po,” tugon niya. “Ikaw ba ang Propetang hinihintay namin?” Sumagot siya, “Hindi po.” “Sino ka kung gayun?” tanong nila uli. “Sabihin mo sa amin para masabi namin sa mga nagsugo sa amin. Ano ang masasabi mo tungkol sa iyong sarili?” Sumagot si Juan, “Ako\n‘Ang tinig ng isang sumisigaw sa ilang:\nTuwirin ninyo ang daraanan ng Panginoon!’”\nAng Propeta Isaias ang maysabi nito."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ang mga nagtanong ay sugo ng mga Pariseo. Muli nilang tinanong si Juan, “Bakit ka nagbibinyag, hindi pala naman ikaw ang Mesiyas, ni si Elias, ni ang Propeta?” Sumagot siya, “Ako’y nagbibinyag sa tubig, ngunit nasa gitna ninyo ang isang hindi ninyo nakikilala. Siya ang susunod sa akin, subalit hindi ako karapat-dapat magkalag man lamang ng tali ng kanyang panyapak.” Ito’y nangyari sa Betania, sa ibayo ng Jordan na pinagbibinyagan ni Juan."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ang Mabuting Balita ng Panginoon."
+                }
+              ],
+              "id": "gospel"
+            }
+          ],
+          "reading_date": "2026-12-13"
+        }
+      ],
+      "liturgical_id": "advent_3_sunday"
     }
   ],
   "errors": [],
-  "last_attempt": "2026-11-23T00:58:05.685Z"
+  "last_attempt": "2026-11-30T02:00:03.908Z"
 }
