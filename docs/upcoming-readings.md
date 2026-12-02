@@ -18,7 +18,7 @@ Manually opened dated pages do not expire or redirect. After using a Mass button
 - `sunday_preparation_hour: 18`: ordinary Sunday retires from the landing-page default at 6 PM, preparing for the next available celebration.
 - `simbang_sunday_hour: 24`: keep Simbang Gabi Sunday's readings until midnight, protecting the 7:30 PM Mass.
 
-Saturday evening prepares for Sunday. On Simbang Gabi weekdays, the civil date has both daytime readings and the next day's anticipated readings; at 6 PM the untouched landing page selects the evening Mass. The header distinguishes the actual evening date from the reading date. Sunday evenings during Simbang Gabi keep Sunday's readings. Christmas Eve selects Christmas's **Vigil Mass**, not an arbitrary Christmas set. Holy Saturday remains on the full **Easter Vigil** until midnight.
+Saturday evening outside Simbang Gabi prepares for Sunday. During December 15–23, anticipated Simbang Gabi uses the same calendar day's readings, including Saturdays and Sundays, following the diocesan rule. At 6 PM the untouched landing page selects the evening Mass, which retains the daytime readings. Christmas Eve selects Christmas's **Vigil Mass**, not an arbitrary Christmas set. Holy Saturday remains on the full **Easter Vigil** until midnight.
 
 These are website preparation defaults, not a claim that a Saturday evening Mass is scheduled at the chapel. The Sunday 6 PM preparation cutoff does not mean Monday's liturgical readings replace Sunday during Mass. A deliberately opened Sunday/date/Mass remains readable after the cutoff.
 
@@ -41,7 +41,7 @@ The existing Monday workflow calls `pnpm readings:update`, so it now prepares th
 
 ## Gospel Acclamation consistency
 
-Run `pnpm songs:update:acclamations` to prepare daytime **and** evening verse choices in the dated JSON. `reading-selection.mjs` supplies the common anticipated-Mass cutoff for both the reader and song pages. Before 6 PM Simbang Gabi shows the day's verse; afterward it shows the next day's verse. Saturday evening uses Sunday's verse, Christmas Eve uses the Vigil's verse, and Holy Saturday never silently becomes Easter Sunday's verse. The song page remains a daily verse view; the Readings landing page is an upcoming-celebration preparation view, so their weekday defaults have different purposes.
+Run `pnpm songs:update:acclamations` to prepare daytime **and** evening verse choices in the dated JSON. `reading-selection.mjs` supplies the common anticipated-Mass cutoff for both the reader and song pages. Simbang Gabi retains the same day's verse before and after 6 PM. Saturday evening outside Simbang Gabi uses Sunday's verse, Christmas Eve uses the Vigil's verse, and Holy Saturday never silently becomes Easter Sunday's verse. The song page remains a daily verse view; the Readings landing page is an upcoming-celebration preparation view, so their weekday defaults have different purposes.
 
 ## Verification
 

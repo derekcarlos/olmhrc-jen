@@ -29,11 +29,11 @@ test("evening contexts are explicit: Saturday, Simbang Gabi, Christmas Eve, and 
   const christmasSunday = readingChoice([{ date: "2028-12-24", id: "christmas_eve" }, { date: "2028-12-25", id: "nativity_of_the_lord" }], new Date("2028-12-24T10:00:00Z"));
   assert.deepEqual(christmasSunday, { date: "2028-12-24", mass: "christmas-vigil" });
 });
-test("date pages retain both daytime and anticipated Simbang Gabi readings", async () => {
+test("anticipated Simbang Gabi retains same-day readings", async () => {
   const r = await upcomingReading("2026-12-15");
   const night = r.masses.find(m => m.id === "anticipated");
-  assert.equal(night.reading_date, "2026-12-16");
-  assert.notEqual(night.sections[0].reference, r.masses[0].sections[0].reference);
+  assert.equal(night.reading_date, "2026-12-15");
+  assert.deepEqual(night.sections, r.masses[0].sections);
   assert.ok(r.masses[0].sections.length >= 4);
 });
 test("Christmas Eve selects the proper Vigil; Holy Saturday retains every Vigil reading", async () => {
@@ -55,15 +55,26 @@ test("a two-week snapshot includes the upcoming and following Sunday, with valid
   assert.equal(weekStart("2026-12-13"), "2026-12-07");
 });
 
-test("the Gospel verse uses daytime before 6 PM and the anticipated source afterward", async () => {
+test("the Gospel verse retains the same-day source for evening Simbang Gabi", async () => {
   const calendar = await buildAcclamationCalendar({ from: "2026-12-15", days: 10 });
   const before = acclamationView(calendar, "alleluia", new Date("2026-12-15T09:59:59Z"));
   const after = acclamationView(calendar, "alleluia", new Date("2026-12-15T10:00:00Z"));
   assert.equal(before.reading_date, "2026-12-15");
-  assert.equal(after.reading_date, "2026-12-16");
-  assert.notEqual(before.verse, after.verse);
+  assert.equal(after.reading_date, "2026-12-15");
+  assert.equal(before.verse, after.verse);
   assert.equal(acclamationView(calendar, "alleluia", new Date("2026-12-20T13:30:00Z")).reading_date, "2026-12-20");
   const christmas = acclamationView(calendar, "alleluia", new Date("2026-12-24T10:00:00Z"));
   assert.equal(christmas.reading_date, "2026-12-25");
   assert.match(christmas.context, /Bisperas/);
+});
+
+test("all nine Simbang Gabi dates retain same-day readings, including Saturday and Sunday", async () => {
+  for (const year of [2026, 2027]) for (let day = 15; day <= 23; day++) {
+    const date = year + "-12-" + day;
+    const record = await upcomingReading(date);
+    for (const mass of record.masses) {
+      assert.equal(mass.reading_date, date);
+      assert.deepEqual(mass.sections, record.masses[0].sections);
+    }
+  }
 });

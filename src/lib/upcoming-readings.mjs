@@ -34,10 +34,9 @@ export async function upcomingReading(date, now = new Date()) {
   record.liturgical_id = (await dayChoices(date)).find(day => !day.isOptional).id;
   record.masses.forEach(mass => { mass.reading_date = date; });
   if (isSimbang(date) && new Date(`${date}T12:00:00Z`).getUTCDay() !== 0) {
-    const nextDate = addDays(date, 1);
-    const next = await daytimeReading(nextDate, now);
-    const mass = next.masses.find(mass => mass.id === next.selected_mass);
-    record.masses.push({ ...mass, id: "anticipated", reading_date: nextDate, display_label: "Simbang Gabi · 7:30 PM", context: `Anticipated Mass · Mga pagbasa para sa ${nextDate}` });
+    // Diocesan rule: anticipated Simbang Gabi retains the civil day’s readings.
+    const mass = record.masses.find(mass => mass.id === record.selected_mass);
+    record.masses.push({ ...mass, id: "anticipated", reading_date: date, display_label: "Simbang Gabi · 7:30 PM", context: `Simbang Gabi · Mga pagbasa para sa ${date}` });
     record.masses[0].display_label = "Mga pagbasa sa araw";
     record.celebration = "Simbang Gabi";
   }

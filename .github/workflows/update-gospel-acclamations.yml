@@ -78,7 +78,7 @@ jobs:
 
             Scheduled monthly on the 1st at 04:27 Philippine time, with 35 days of verses to allow for 31-day months and a short review window. Please merge before the previously published range expires.
 
-            Includes the chapel's confirmed Simbang Gabi rule: December 15–23 evening Masses use the following day's readings, except Sunday evenings retain Sunday's readings.
+            Includes the chapel's confirmed Simbang Gabi rule: December 15–23 evening Masses use the same calendar day's readings, in accordance with the diocesan rule.
 
             Only `src/data/gospel-acclamations.json` is included. Song lyrics, the Sunday readings snapshot, and workflows are unchanged.
 

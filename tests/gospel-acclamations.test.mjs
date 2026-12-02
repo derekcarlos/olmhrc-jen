@@ -22,25 +22,16 @@ test("Sunday and weekday verses resolve independently of the Sunday snapshot", a
   assert.match(weekday.lectionary_key, /^weekday-2\//);
 });
 
-test("Simbang Gabi anticipates the next day except on Sunday evenings", async () => {
-  const first = await acclamationForDate("2026-12-15");
-  assert.equal(first.reading_date, "2026-12-16");
-  assert.equal(first.context, "Simbang Gabi · 7:30 PM");
-  assert.match(first.verse, /Halina’t kami’y dalawin/);
-  const saturday = await acclamationForDate("2026-12-19");
-  assert.equal(saturday.reading_date, "2026-12-20");
-  assert.equal(saturday.lectionary_key, "year-b/advent_4_sunday");
-  const sunday = await acclamationForDate("2026-12-20");
-  assert.equal(sunday.reading_date, "2026-12-20");
-  assert.equal(sunday.verse, saturday.verse);
-  const last = await acclamationForDate("2026-12-23");
-  assert.equal(last.reading_date, "2026-12-24");
-  assert.match(last.verse, /Sinag ng bukang-liwayway/);
-  assert.equal((await acclamationForDate("2026-12-14")).reading_date, "2026-12-14");
-  const future = await acclamationForDate("2027-12-15");
-  assert.equal(future.reading_date, "2027-12-16");
-  assert.ok(future.source_date.endsWith("12-16"));
-  assert.equal(future.verse, first.verse, "December 16's proper verse is reused, not a different Advent weekday");
+test("Simbang Gabi uses same-day acclamations throughout December 15–23", async () => {
+  for (const year of [2026, 2027]) for (let day = 15; day <= 23; day++) {
+    const date = year + "-12-" + day;
+    const evening = await acclamationForDate(date);
+    const daytime = await acclamationForDate(date, { simbang: null });
+    assert.equal(evening.reading_date, date);
+    assert.equal(evening.context, "Simbang Gabi · 7:30 PM");
+    assert.equal(evening.lectionary_key, daytime.lectionary_key);
+    assert.equal(evening.verse, daytime.verse);
+  }
 });
 
 test("Lent uses Misa Pasyon; Easter returns to Alleluia and never uses the Sequence as the verse", async () => {
