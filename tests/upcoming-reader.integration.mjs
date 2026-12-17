@@ -33,7 +33,11 @@ for (const [date, tileCount] of [["2026-11-15", 0], ["2026-12-08", 2], ["2026-12
       assert.equal(new URL(dom.window.location.href).searchParams.get("mass"), choice.dataset.readingMassChoice);
     }
     if (date === "2027-03-27") assert.equal(panels[0].querySelectorAll("[data-reading-section]").length, 17);
-    if (date === "2026-12-15") assert.match(root.querySelector("[data-reading-context]").textContent, /16/);
+    if (date === "2026-12-15") {
+      const simbangMass = panels.find(panel => panel.dataset.readingMass === "anticipated");
+      assert.equal(simbangMass.dataset.massReadingDate, date);
+      assert.equal(root.querySelector("[data-reading-context]").textContent, `Simbang Gabi · Mga pagbasa para sa ${date}`);
+    }
     doc.dispatchEvent(new dom.window.Event("visibilitychange"));
     assert.equal(root.querySelector("[data-readings-content]").hidden, false);
   } finally {
